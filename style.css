@@ -1,0 +1,106 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+body{
+    background: rgba(0,0,0,0.7) url('img14.jpg') center center fixed;
+    background-size: cover;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.container h1{
+    font-size: 40px;
+    color: #fff;
+    text-transform: capitalize;
+}
+
+.content{
+    width: 1200px;
+    height: auto;
+    margin: 25px;
+    position: relative;
+    color: white;
+}
+
+.content h3{
+    color: white;
+    font-family: 'Times New Roman';
+    font-size: 40px;
+    padding-left: 12px;
+    margin-top: 310px;
+    letter-spacing: 2px;
+    text-transform: capitalize;
+}
+
+.content h3 span{
+    color: #ff7200;
+}
+
+.content h2{
+    color: white;
+    font-family: sans-serif;
+    font-size: 30px;
+    letter-spacing: 2px;
+    width: 1200px;
+    height: 40px;
+}
+
+.content p{
+    color: white;
+    letter-spacing: 1px;
+    font-size: 19px; 
+    padding: 5px;
+}
+
+.btn{
+    width: 150px;
+    height: 40px;
+    background: #ff7200;
+    border: none;
+    margin-bottom: 10px;
+    margin-left: 15px;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn a{
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: white;
+    transition: 0.5s;
+}
+
+.navbar ul li{
+    display: inline-block;
+    padding-right: 70px;
+    text-transform: uppercase;
+}
+
+.navbar ul li a{
+    text-decoration: none;
+    color: rgb(96, 96, 96);
+}
+
+.navbar {
+    background-color: white;
+    width: 2000px;
+    text-align: center;
+    line-height: 90px;
+    letter-spacing: 3px;
+    font-family: arial;
+    font-size: 14px;
+    font-weight: bold;
+}
+
